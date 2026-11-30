@@ -2,6 +2,7 @@ export const places = [
   {
     name: "Letchworth SP",
     category: "New_York_State_Park",
+    additionalCatagories: ["Hiking_Spot"],
     visited: true,
     coordinates: [-77.98333, 42.63472],
     description: "NYS Park, -77.98333, 42.63472, Been.",
@@ -3789,6 +3790,7 @@ export const places = [
   {
     name: "Lime Hollow Nature Centre",
     category: "Cortland_County_Park",
+    additionalCatagories: ["Hiking_Spot"],
     visited: false,
     coordinates: [-76.2513810, 42.5691398],
     description: "Cortland County Park, -76.2513810, 42.5691398"

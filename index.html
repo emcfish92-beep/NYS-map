@@ -4269,7 +4269,7 @@ legendCategoryIcons.forEach(icon => {
 
       const shouldShow =
         selectedCategories.size === 0 ||
-        selectedCategories.has(marker.category);
+        marker.categories.some(category => selectedCategories.has(category));
 
       marker.element.style.display = shouldShow ? "" : "none";
 
