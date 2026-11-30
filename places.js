@@ -3171,7 +3171,7 @@ export const places = [
   },
   {
     name: "Golden Hill State Forest",
-    category: "Hiking",
+    category: "Hiking_Spot",
     visited: false,
     coordinates: [-78.5349, 42.2474],
     description: "Hiking, -78.5349, 42.2474"
@@ -3189,7 +3189,610 @@ export const places = [
     visited: false,
     coordinates: [-78.5184, 42.2976],
     description: "Campsite, -78.5184, 42.2976"
+  },
+  {
+    name: "Sunny Hill Campground",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-78.18102, 42.09537],
+    description: "Campsite, -78.18102, 42.09537"
+  },
+  {
+    name: "Breezy Point Campground",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-78.0664, 42.1194],
+    description: "Campsite, -78.0664, 42.1194"
+  },
+  {
+    name: "All Adventures Campground",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-78.145090, 42.201040],
+    description: "Campsite, -78.145090, 42.201040"
+  },
+  {
+    name: "Outdoor Xtreme Paintball",
+    category: "Adventure_Activity",
+    visited: false,
+    coordinates: [-78.0691641, 42.3114101],
+    description: "Paintballing and Airsoft, -78.0691641, 42.3114101"
+  },
+  {
+    name: "Evergreen Trails Campground",
+    category: "Campsite",
+    visited: true,
+    coordinates: [-78.0155, 42.3662],
+    description: "Campsite, -78.0155, 42.3662"
+  },
+  {
+    name: "Camp Emerald Acres",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-78.3882, 42.2861],
+    description: "Campsite, -78.3882, 42.2861"
+  },
+  {
+    name: "Campground Adventures",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-78.4141, 42.2524],
+    description: "Campsite, -78.4141, 42.2524"
+  },
+  {
+    name: "Houghton/ Letchworth KOA",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-78.166359, 42.442886],
+    description: "Campsite, -78.166359, 42.442886"
+  },
+  {
+    name: "Swift Hill State Forest",
+    category: "Hiking_Spot",
+    visited: false,
+    coordinates: [-78.2272, 42.4517],
+    description: "Hiking, -78.2272, 42.4517"
+  },
+  {
+    name: "Windy Hills Campground",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-78.2652, 42.4406],
+    description: "Campsite, -78.2652, 42.4406"
+  },
+  {
+    name: "Cold Creek State Forest",
+    category: "Hiking_Spot",
+    visited: false,
+    coordinates: [-78.2195, 42.5134],
+    description: "Hiking, -78.2195, 42.5134"
+  },
+  {
+    name: "Wiscoy Falls",
+    category: "Waterfall",
+    visited: true,
+    coordinates: [-78.0824, 42.5048],
+    description: "Waterfall, non-accessible, -78.0824, 42.5048"
+  },
+  {
+    name: "Lost Nation State Forest",
+    category: "Hiking_Spot",
+    visited: false,
+    coordinates: [-78.262986, 42.501207],
+    description: "Hiking, -78.262986, 42.501207"
+  },
+  {
+    name: "Arcade and Attica Railroad",
+    category: "Non_Outdoor_Cool_Thing",
+    visited: false,
+    coordinates: [-78.4239, 42.5351],
+    description: "Steam Train, -78.4239, 42.5351"
+  },
+  {
+    name: "Silver Lake State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-78.0525, 42.68357],
+    description: "NY State Park, -78.0525, 42.68357"
+  },
+  {
+    name: "Warsaw Falls",
+    category: "Waterfall",
+    visited: true,
+    coordinates: [-78.15238, 42.73253],
+    description: "Waterfall, may be accessible by creek, -78.15238, 42.73253"
+  },
+  {
+    name: "Darien Lakes State Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-78.4300, 42.9000],
+    description: "NY State Park, -78.4300, 42.9000"
+  },
+  {
+    name: "Darien Lakes SP Campground",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-78.38889, 42.90111],
+    description: "Campsite, -78.38889, 42.90111"
+  },
+  {
+    name: "Beaver Island State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-78.9497613, 42.9670013],
+    description: "NY State Park, -78.9497613, 42.9670013"
+  },
+  {
+    name: "Iroquois National Windlife Refuge",
+    category: "Hiking",
+    visited: true,
+    coordinates: [-78.4072, 43.112],
+    description: "Hiking, -78.4072, 43.112"
+  },
+  {
+    name: "Iroquois National Wildlife Refuce XC Skiing",
+    category: "Cross_Country_Skiing",
+    visited: false,
+    coordinates: [-78.369662, 43.124848],
+    description: "7-mile XC ski loop, -78.369662, 43.124848"
+  },
+  {
+    name: "John B Austin Nature Trail",
+    category: "Hiking_Spot",
+    visited: true,
+    coordinates: [-78.65850, 43.20486],
+    description: "Hiking, -78.65850, 43.20486"
+  },
+  {
+    name: "Artpark",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-79.0431, 43.1639],
+    description: "NY State Park, -79.0431, 43.1639"
+  },
+  {
+    name: "Joseph Davis State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-79.03153, 43.20736],
+    description: "NY State Park, -79.03153, 43.20736"
+  },
+  {
+    name: "Fort Niagara State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-79.055, 43.262],
+    description: "NY State Park, -79.055, 43.262"
+  },
+  {
+    name: "Four Mile Creek State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-78.9981, 43.2750],
+    description: "NY State Park, -78.9981, 43.2750"
+  },
+  {
+    name: "Four Mile Creek SP Campground",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-78.99528, 43.27444],
+    description: "Campsite, -78.99528, 43.27444"
+  },
+  {
+    name: "Wilson-Tuscarora State Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-78.85294, 43.30704],
+    description: "NY State Park, -78.85294, 43.30704"
+  },
+  {
+    name: "Olcott Beach State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-78.7074, 43.3399],
+    description: "NY State Park, -78.7074, 43.3399"
+  },
+  {
+    name: "Golden Hill State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-78.479, 43.369],
+    description: "NY State Park, -78.479, 43.369"
+  },
+  {
+    name: "Golden Hill SP Campground",
+    category: "Campsite",
+    visited: true,
+    coordinates: [-78.46972, 43.36833],
+    description: "-78.46972, 43.36833"
+  },
+  {
+    name: "Lakeside Beach State Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-78.2372, 43.3670],
+    description: "NY State Park, -78.2372, 43.3670"
+  },
+  {
+    name: "Lakeside Beach SP Campground",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-78.2375, 43.36694],
+    description: "Campsite, -78.2375, 43.36694"
+  },
+  {
+    name: "Oak Orchard State Marine Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-78.1957, 43.3699],
+    description: "NY State Park, -78.1957, 43.3699"
+  },
+  {
+    name: "Hamlin Beach State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-77.9521, 43.3619],
+    description: "NY State Park, -77.9521, 43.3619"
+  },
+  {
+    name: "Hamlin Beach SP Campground",
+    category: "Campsite",
+    visited: true,
+    coordinates: [-77.95861, 43.36139],
+    description: "Campsite, -77.95861, 43.36139"
+  },
+  {
+    name: "Harley Mayo Park at Boyd's Corner",
+    category: "Steuben_County_Park",
+    visited: false,
+    coordinates: [-77.473254, 42.140858],
+    description: "Stepuben County Park, -77.473254, 42.140858"
+  },
+  {
+    name: "Pinnacle State Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-77.2150, 42.0950],
+    description: "NY State Park, -77.2150, 42.0950"
+  },
+  {
+    name: "Stewart Park Pool",
+    category: "Other_Park",
+    visited: false,
+    coordinates: [-77.06168, 42.16092],
+    description: "Pool, -77.06168, 42.16092"
+  },
+  {
+    name: "Hornby Park",
+    category: "Steuben_County_Park",
+    visited: false,
+    coordinates: [-76.994505, 42.230762],
+    description: "Steuben County Park, -76.994505, 42.230762"
+  },
+  {
+    name: "Corning Museum of Glass",
+    category: "Non_Park_Cool_Thing",
+    visited: false,
+    coordinates: [-77.0543, 42.1498],
+    description: "Glass Museum, -77.0543, 42.1498"
+  },
+  {
+    name: "Mossy Bank Park",
+    category: "Steuben County Park",
+    visited: false,
+    coordinates: [-77.32431, 42.31683],
+    description: "Steuben County Park, -77.32431, 42.31683"
+  },
+  {
+    name: "Birdseye Hollow Park",
+    category: "Steuben_County_Park",
+    visited: false,
+    coordinates: [-77.1484, 42.3704],
+    description: "Steuben County Park, -77.1484, 42.3704"
+  },
+  {
+    name: "Champlin Beach Park, ",
+    category: "Steuben_County_Park",
+    visited: true,
+    coordinates: [-77.214575, 42.402386],
+    description: "Steuben County Park, -77.214575, 42.402386"
+  },
+  {
+    name: "Newtown Battlefield State Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-76.73333, 42.04528],
+    description: "NY State Park, -76.73333, 42.04528"
+  },
+  {
+    name: "Mark Twain State Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-76.8269, 42.2061],
+    description: "NY State Park, -76.8269, 42.2061"
+  },
+  {
+    name: "Kanakadea Park",
+    category: "Steuben_County_Park",
+    visited: false,
+    coordinates: [-77.7125967, 42.3502665],
+    description: "Steuben County Park, -77.7125967, 42.3502665"
+  },
+  {
+    name: "Kanakadea Park Campground",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-77.7128, 42.3531],
+    description: "Campsite, -77.7128, 42.3531"
+  },
+  {
+    name: "Keuka Lake State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-77.1333, 42.5916],
+    description: "NY State Park, -77.1333, 42.5916"
+  },
+  {
+    name: "Hunt Hollow Ski Club",
+    category: "Downhill_Skiing",
+    visited: false,
+    coordinates: [-77.4767, 42.6458],
+    description: "Downhill Skiing *PRIVATE*, -77.4767, 42.6458"
+  },
+  {
+    name: "Keuka Lake SP Campground",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-77.13111, 42.59528],
+    description: "Campsite, -77.13111, 42.59528"
+  },
+  {
+    name: "Harvey Swimming Pool",
+    category: "Other_Park",
+    visited: false,
+    coordinates: [-77.9189913, 42.7290232],
+    description: "Outdoor Pool, -77.9189913, 42.7290232"
+  },
+  {
+    name: "Reynold's Gully",
+    category: "Livingston_County_Park",
+    visited: false,
+    coordinates: [-77.591566, 42.669345],
+    description: "Livingston County Park, -77.591566, 42.669345"
+  },
+  {
+    name: "Tamarack Campgrounds",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-77.572234, 42.661245],
+    description: "Campsite, -77.572234, 42.661245"
+  },
+  {
+    name: "Harriet Hollister Spencer State Recreation Area",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-77.5258, 42.6944],
+    description: "NY State Park, -77.5258, 42.6944"
+  },
+  {
+    name: "Harriet Hollister XC Ski Loops",
+    category: "Cross_Country_Skiing",
+    visited: false,
+    coordinates: [-77.5122632, 42.6887766],
+    description: "Cross County Skiing, -77.5122632, 42.6887766"
+  },
+  {
+    name: "Onanda Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-77.3144, 42.7823],
+    description: "NY State Park, -77.3144, 42.7823"
+  },
+  {
+    name: "Deep Run Beach",
+    category: "Ontario_County_Park",
+    visited: true,
+    coordinates: [-77.25945, 42.82058],
+    description: "Ontario County Park, -77.25945, 42.82058"
+  },
+  {
+    name: "Sonnenberg Gardens and Mansion State Historic Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-77.2722, 42.8983],
+    description: "NY State Park, -77.2722, 42.8983"
+  },
+  {
+    name: "Seneca Lake State Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-76.9455, 42.8726],
+    description: "NY State Park, -76.9455, 42.8726"
+  },
+  {
+    name: "Sampson State Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-76.9019, 42.7242],
+    description: "NY State Park, -76.9019, 42.7242"
+  },
+  {
+    name: "Lodi Point State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-76.87521, 42.61879],
+    description: "NY State Park, -76.87521, 42.61879"
+  },
+  {
+    name: "Potomac Group Campground",
+    category: "Campsite",
+    visited: true,
+    coordinates: [-76.7880, 42.4920],
+    description: "Group Campground, -76.7880, 42.4920"
+  },
+  {
+    name: "Watkins Glen State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-76.8714, 42.3758],
+    description: "NY State Park, -76.8714, 42.3758"
+  },
+  {
+    name: "Watkins Glen SP Campground",
+    category: "Campsite",
+    visited: true,
+    coordinates: [-76.90111, 42.36861],
+    description: "Campsite, -76.90111, 42.36861"
+  },
+  {
+    name: "Robert H Treman SP Campground",
+    category: "Campsite",
+    visited: true,
+    coordinates: [-76.55639, 42.39778],
+    description: "Campsite, -76.55639, 42.39778"
+  },
+  {
+    name: "Allan H Treman State Marine Park",
+    category: "New_York_State_Park",
+    visited: false,
+    coordinates: [-76.5163, 42.4595],
+    description: "NY State Park, -76.5163, 42.4595"
+  },
+  {
+    name: "Taughannock Falls State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-76.60611, 42.54278],
+    description: "NY State Park, -76.60611, 42.54278"
+  },
+  {
+    name: "Cayuga Nature Centre",
+    category: "Hiking_Spot",
+    visited: false,
+    coordinates: [-76.5549, 42.5188],
+    description: "Hiking, -76.5549, 42.5188"
+  },
+  {
+    name: "Ithaca Falls",
+    category: "Waterfall",
+    visited: true,
+    coordinates: [-76.4917, 42.4528],
+    description: "Waterfall, -76.4917, 42.4528"
+  },
+  {
+    name: "Mulholland Wildflower Preserve",
+    category: "Hiking_Spot",
+    visited: true,
+    coordinates: [-76.4842, 42.4326],
+    description: "Hiking, -76.4842, 42.4326"
+  },
+  {
+    name: "Salt Point Natural Area",
+    category: "Hiking_Spot",
+    visited: false,
+    coordinates: [-76.546563, 42.539829],
+    description: "Hiking, -76.546563, 42.539829"
+  },
+  {
+    name: "Simms Jennings Preserve at Cayuga Cliffs",
+    category: "Hiking_Spot",
+    visited: false,
+    coordinates: [-76.5635, 42.5616],
+    description: "Hiking, -76.5635, 42.5616"
+  },
+  {
+    name: "Logan Hill Nature Preserve",
+    category: "Tioga_County_Park",
+    visited: false,
+    coordinates: [-76.33667, 42.22833],
+    description: "Tioga County Park, -76.33667, 42.22833"
+  },
+  {
+    name: "Hiwatha Island",
+    category: "Tioga_County_Park",
+    visited: false,
+    coordinates: [-76.2094, 42.0842],
+    description: "Tioga County Park, Kayak access ONLY, -76.2094, 42.0842"
+  },
+  {
+    name: "Hickories Park",
+    category: "Tioga_County_Park",
+    visited: false,
+    coordinates: [-76.2258, 42.0913],
+    description: "Tioga County Park, -76.2258, 42.0913"
+  },
+  {
+    name: "Hickories Park Campground",
+    category: "Campsite",
+    visited: false,
+    coordinates: [-76.225834, 42.091354],
+    description: "Campsite, -76.225834, 42.091354"
+  },
+  {
+    name: "Stair Park",
+    category: "Broome_County_Park",
+    visited: false,
+    coordinates: [-75.9584, 42.0772],
+    description: "Broome County Park, -75.9584, 42.0772"
+  },
+  {
+    name: "Chenango Valley State Park",
+    category: "New_York_State_Park",
+    visited: true,
+    coordinates: [-75.8320, 42.2175],
+    description: "NY State Park, -75.8320, 42.2175"
+  },
+  {
+    name: "Chanango Valley SP Campground",
+    category: "Campsite",
+    visited: true,
+    coordinates: [-75.82778, 42.21556],
+    description: "Campsite, -75.82778, 42.21556"
+  },
+  {
+    name: "Cook Park",
+    category: "Chenango_County_Park",
+    visited: false,
+    coordinates: [-75.74791, 42.2984],
+    description: "Chenango County Park, -75.74791, 42.2984"
+  },
+  ,
+  {
+    name: "Greek Peak Mountain Resort",
+    category: "Downhill_Skiing",
+    visited: false,
+    coordinates: [-76.1460, 42.5086],
+    description: "Ski Resort, -76.1460, 42.5086"
+  },
+  {
+    name: "Hope Lake Park",
+    category: "Cortland_County_Park",
+    visited: false,
+    coordinates: [-76.14587, 42.51441],
+    description: "Cortland County Park, -76.14587, 42.51441"
+  },
+  {
+    name: "Tuller Hill State Forest",
+    category: "Hiking",
+    visited: false,
+    coordinates: [-76.133125, 42.530705],
+    description: "Hiking, -76.133125, 42.530705"
+  },
+  {
+    name: "Hoxie Gorge State Forest",
+    category: "Hiking",
+    visited: false,
+    coordinates: [-76.0702884, 42.5378583],
+    description: "Hiking, -76.0702884, 42.5378583"
+  },
+  {
+    name: "Lime Hollow Nature Centre",
+    category: "Cortland_County_Park",
+    visited: false,
+    coordinates: [-76.2513810, 42.5691398],
+    description: "Cortland County Park, -76.2513810, 42.5691398"
   }
-
+ 
  
 ];

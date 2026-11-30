@@ -2336,6 +2336,39 @@ body {
   background-color: #14283D;
 }
 
+ /* Personal visited button */
+
+.popup-visited-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 12px;
+  margin-bottom: 10px;
+  background: #14283D;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.popup-visited-button svg {
+  width: 18px;
+  height: 18px;
+}
+
+.popup-visited-button.is-visited {
+  color: #A4E83B;
+}
+
+.popup-visited-button.is-visited svg {
+  fill: #A4E83B;
+}
+ 
  </style>
 
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -3941,6 +3974,47 @@ const placeMarkers = new Map();
 /*
   Store markers for category filtering.
 */
+
+// ==========================================
+// PERSONAL VISITED PLACES
+// ==========================================
+
+const visitedStorageKey = "personalVisitedPlaces";
+
+function loadVisitedPlaces() {
+  try {
+    const saved = JSON.parse(
+      localStorage.getItem(visitedStorageKey) || "[]"
+    );
+
+    return new Set(Array.isArray(saved) ? saved : []);
+  } catch (error) {
+    return new Set();
+  }
+}
+
+const personalVisitedPlaces = loadVisitedPlaces();
+
+function isPlaceVisited(place) {
+  return personalVisitedPlaces.has(tripPlaceKey(place));
+}
+
+function togglePlaceVisited(place) {
+  const key = tripPlaceKey(place);
+
+  if (personalVisitedPlaces.has(key)) {
+    personalVisitedPlaces.delete(key);
+  } else {
+    personalVisitedPlaces.add(key);
+  }
+
+  localStorage.setItem(
+    visitedStorageKey,
+    JSON.stringify([...personalVisitedPlaces])
+  );
+
+  return personalVisitedPlaces.has(key);
+}
 const filterableMarkers = [];
 
 places.forEach(place => {
@@ -3950,8 +4024,8 @@ places.forEach(place => {
 
   markerElement.className = "custom-marker";
 
-  // Add white ring if this place has been visited
-  if (place.visited === true) {
+  // Apply the user's personal visited status
+  if (isPlaceVisited(place)) {
     markerElement.classList.add("visited-marker");
   }
 
@@ -4012,12 +4086,14 @@ places.forEach(place => {
             ${place.category.replaceAll("_", " ")}
           </p>
 
-          <p>
-            <strong>Visited:</strong>
-            ${place.visited ? "Yes" : "No"}
-          </p>
 
                     <p>${place.description}</p>
+                    <button type="button"
+                      class="popup-visited-button ${isPlaceVisited(place) ? "is-visited" : ""}"
+                      aria-pressed="${isPlaceVisited(place)}">
+                      <i data-lucide="star"></i>
+                      <span>${isPlaceVisited(place) ? "Visited ✓" : "Mark as visited"}</span>
+                    </button>
 
           ${place.trailDistance
             ? `<p><strong>Trail distance:</strong> ${place.trailDistance}</p>`
@@ -4040,6 +4116,54 @@ places.forEach(place => {
     )
 
     .addTo(map);
+
+    // Personal visited button functionality
+marker.getPopup().on("open", function () {
+
+  const popupElement = marker.getPopup().getElement();
+
+  const visitedButton = popupElement.querySelector(
+    ".popup-visited-button"
+  );
+
+  if (!visitedButton) return;
+
+  function updateVisitedAppearance() {
+
+    const visited = isPlaceVisited(place);
+
+    markerElement.classList.toggle(
+      "visited-marker", visited
+    );
+
+    visitedButton.classList.toggle(
+      "is-visited", visited
+    );
+
+    visitedButton.setAttribute(
+      "aria-pressed", String(visited)
+    );
+
+    visitedButton.querySelector("span").textContent =
+      visited ? "Visited ✓" : "Mark as visited";
+
+  }
+
+  updateVisitedAppearance();
+
+  visitedButton.onclick = function (event) {
+
+    event.stopPropagation();
+
+    togglePlaceVisited(place);
+
+    updateVisitedAppearance();
+
+  };
+
+  lucide.createIcons();
+
+});
 
     marker.getPopup().on("open", () => {
       lucide.createIcons({
@@ -4841,6 +4965,7 @@ const tripClearButton = document.getElementById("trip-clear-button");
 
 // Current trip (temporary until Stage 4)
 let currentTrip = null;
+
 let tripSelectionMode = false;
 let homeBaseSelectionMode = false;
 
