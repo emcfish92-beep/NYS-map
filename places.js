@@ -1975,7 +1975,7 @@ export const places = [
   },
   {
     name: "Hamilton Falls",
-    category: "Waterfalls",
+    category: "Waterfall",
     visited: false,
     coordinates: [-72.76217, 43.13616],
     description: "Waterfalls, -72.76217, 43.13616"
@@ -3326,7 +3326,7 @@ export const places = [
   },
   {
     name: "Iroquois National Windlife Refuge",
-    category: "Hiking",
+    category: "Hiking_Spot",
     visited: true,
     coordinates: [-78.4072, 43.112],
     description: "Hiking, -78.4072, 43.112"
@@ -3775,14 +3775,14 @@ export const places = [
   },
   {
     name: "Tuller Hill State Forest",
-    category: "Hiking",
+    category: "Hiking_Spot",
     visited: false,
     coordinates: [-76.133125, 42.530705],
     description: "Hiking, -76.133125, 42.530705"
   },
   {
     name: "Hoxie Gorge State Forest",
-    category: "Hiking",
+    category: "Hiking_Spot",
     visited: false,
     coordinates: [-76.0702884, 42.5378583],
     description: "Hiking, -76.0702884, 42.5378583"
@@ -3794,6 +3794,125 @@ export const places = [
     visited: false,
     coordinates: [-76.2513810, 42.5691398],
     description: "Cortland County Park, -76.2513810, 42.5691398"
+  },
+  {
+    name: "Arctic China State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.3598, 42.1676],
+    description: "Hiking, -75.3598, 42.1676"
+  },
+  {
+    name: "Oquaga State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-75.4261, 42.1761],
+    description: "Hiking, -75.4261, 42.1761"
+  },
+  {
+    name: "Oquaga SP Campground",
+    category: "Campsite",
+    additionalCatagories: [],
+    coordinates: [-75.41833, 42.18917],
+    description: "Campsite, -75.41833, 42.18917"
+  },
+  {
+    name: "Barbour Brook State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.3144, 42.1485],
+    description: "Hiking, -75.3144, 42.1485"
+  },
+  {
+    name: "East Sidney Lake Park",
+    category: "Delaware_County_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-75.223330, 42.325000],
+    description: "Delaware County Park, -75.223330, 42.325000"
+  },
+  {
+    name: "Bear Spring Mountain Campground and Day Use Area",
+    category: "Delaware_County_Park",
+    additionalCatagories: ["Campsite", "Lake", "Hiking_Spot"],
+    coordinates: [-75.069569, 42.119933],
+    description: "-75.069569, 42.119933"
+  },
+  {
+    name: "Robert W Nichol Nature Preserve and Science Centre",
+    category: "Hiking_Spot",
+    additionalCatagories: ["Non_Outdoor_Cool_Thing"],
+    coordinates: [-75.2893, 41.9565],
+    description: "-75.2893, 41.9565"
+  },
+  {
+    name: "Beaverkill Campground",
+    category: "Campsite",
+    additionalCatagories: [],
+    coordinates: [-74.8408, 41.9786],
+    description: "Campsite, -74.8408, 41.9786"
+  },
+  {
+    name: "Little Pond Campground",
+    category: "Campsite",
+    additionalCatagories: ["Hiking_Spot", "Lake"],
+    coordinates: [-74.74103, 42.03431],
+    description: "Campsite, -74.74103, 42.03431"
+  },
+  {
+    name: "Mongaup Pond Campground",
+    category: "Campsite",
+    additionalCatagories: ["Lake"],
+    coordinates: [-74.6865, 41.9646],
+    description: "-74.6865, 41.9646"
+  },
+  {
+    name: "R.V.Riddell State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-74.9456, 42.4758],
+    description: "NY State Park, -74.9456, 42.4758"
+  },
+  {
+    name: "South Hill State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-74.852277, 42.500918],
+    description: "Hiking, -74.852277, 42.500918"
+  },
+  {
+    name: "SUNY Delhi Outdoor Education Centre",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-74.92528, 42.27417],
+    description: "Hiking, -74.92528, 42.27417"
+  },
+  {
+    name: "Murphy Hill State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-74.863806, 42.120485],
+    description: "-74.863806, 42.120485"
+  },
+  {
+    name: "Glimmerglass State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: [],
+    coordinates: [-74.8622, 42.7866],
+    description: "NY State Park, -74.8622, 42.7866"
+  },
+  {
+    name: "Gilbert Lake State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: ["Lake", "Hiking_Spot"],
+    coordinates: [-75.13250, 42.58667],
+    description: "-75.13250, 42.58667"
+  },
+  {
+    name: "Gilbert Lake SP Campground",
+    category: "Campsite",
+    additionalCatagories: [],
+    coordinates: [-75.11686, 42.56677],
+    description: "Campsite, -75.11686, 42.56677"
   }
  
  

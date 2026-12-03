@@ -6,7 +6,7 @@
 
   <meta
     name="viewport"
-    content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    content="width=device-width, initial-scale=1.0"
   >
 
   <title>New York Outdoor Map</title>
@@ -2369,6 +2369,21 @@ body {
   fill: #A4E83B;
 }
  
+ /* Remove distance scale border */
+.maplibregl-ctrl-scale {
+  border: none !important;
+}
+
+/* Remove attribution button touch focus outline */
+.maplibregl-ctrl-attrib-button:focus:not(:focus-visible) {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.maplibregl-ctrl-attrib-button {
+  -webkit-tap-highlight-color: transparent;
+}
+ 
  </style>
 
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -2537,7 +2552,7 @@ body {
 
   <div class="legend-item">
     <span class="legend-color Beach-color">
-      <i data-lucide="mound-shovel"></i>
+      <i data-lucide="droplet"></i>
     </span>
     Beach
   </div>
@@ -3958,7 +3973,7 @@ const categoryIcons = {
   Other_Park: "flower",
   Dary_Sky_Spot: "star",
   Event: "calendar",
-  Beach: "mound-shovel"
+  Beach: "droplet"
 
 };
 
