@@ -439,8 +439,8 @@ export const places = [
     name: "Bryce Canyon National Park",
     category: "National_Park",
     visited: true,
-    coordinates: [37.6184069, -112.1421787],
-    description: "National Park, 37.6184069, -112.1421787."
+    coordinates: [-112.1421787, 37.6184069],
+    description: "National Park, -112.1421787, 37.6184069."
   },
   {
     name: "Canyonlands National Park",
@@ -3950,7 +3950,7 @@ export const places = [
     description: "Hiking, -75.967897, 42.637895"
   },
   {
-    name: "Cheningo Camping Area",
+    name: "Chenango Camping Area",
     category: "Campsite",
     additionalCatagories: [],
     coordinates: [-75.967897, 42.637895],

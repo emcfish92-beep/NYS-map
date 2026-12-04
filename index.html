@@ -4032,6 +4032,20 @@ function togglePlaceVisited(place) {
 }
 const filterableMarkers = [];
 
+// TEMPORARY CHECK FOR INVALID COORDINATES
+console.table(
+  places.filter(place =>
+    !Array.isArray(place.coordinates) ||
+    place.coordinates.length !== 2 ||
+    !place.coordinates.every(Number.isFinite) ||
+    Math.abs(place.coordinates[1]) > 90 ||
+    Math.abs(place.coordinates[0]) > 180
+  ).map(place => ({
+    name: place.name,
+    coordinates: JSON.stringify(place.coordinates)
+  }))
+);
+
 places.forEach(place => {
 
   // Create the colored outer circle
