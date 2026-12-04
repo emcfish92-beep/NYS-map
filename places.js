@@ -439,8 +439,8 @@ export const places = [
     name: "Bryce Canyon National Park",
     category: "National_Park",
     visited: true,
-    coordinates: [-122.18, 37.57],
-    description: "National Park, -122.18, 37.57."
+    coordinates: [37.6184069, -112.1421787],
+    description: "National Park, 37.6184069, -112.1421787."
   },
   {
     name: "Canyonlands National Park",
@@ -1017,7 +1017,7 @@ export const places = [
     description: "Rock Formations, ticketed, -85.3503, 34.9733."
   },
   {
-    name: "Kaaterskill Falls",
+    name: "Katterskill Falls",
     category: "Waterfall",
     visited: false,
     coordinates: [-74.0706, 42.1911],
@@ -2168,13 +2168,6 @@ export const places = [
     visited: true,
     coordinates: [-79.588625, 42.238785],
     description: "Swim Spot, -79.588625, 42.238785"
-  },
-  {
-    name: "Kaaterskill Falls",
-    category: "Waterfall",
-    visited: false,
-    coordinates: [-74.06319, 42.19342],
-    description: "Waterfall, -74.06319, 42.19342"
   },
   {
     name: "Mt. Nemo Conservation Area",
@@ -3473,7 +3466,7 @@ export const places = [
   },
   {
     name: "Corning Museum of Glass",
-    category: "Non_Park_Cool_Thing",
+    category: "Non_Outdoor_Cool_Thing",
     visited: false,
     coordinates: [-77.0543, 42.1498],
     description: "Glass Museum, -77.0543, 42.1498"
@@ -3913,6 +3906,202 @@ export const places = [
     additionalCatagories: [],
     coordinates: [-75.11686, 42.56677],
     description: "Campsite, -75.11686, 42.56677"
+  },
+  {
+    name: "Hunts Pond State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.3696, 42.5943],
+    description: "Hiking, -75.3696, 42.5943"
+  },
+  {
+    name: "Bowman Lake State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-75.68, 42.52],
+    description: "NY State Park, -75.68, 42.52"
+  },
+  {
+    name: "Bowman Lake State Park Campground",
+    category: "Campsite",
+    additionalCatagories: [],
+    coordinates: [-75.705, 42.49583],
+    description: "Campsite, -75.705, 42.49583"
+  },
+  {
+    name: "Preston Pryde Park",
+    category: "Other_Park",
+    additionalCatagories: [],
+    coordinates: [-75.6232, 42.5340],
+    description: "-75.6232, 42.5340"
+  },
+  {
+    name: "Rodgers Environmental Education Centre",
+    category: "Hiking_Spot",
+    additionalCatagories: ["Cross_Country_Skiing", "Snowshoeing"],
+    coordinates: [-75.5177857, 42.684111],
+    description: "-75.5177857, 42.684111"
+  },
+  {
+    name: "Taylor Valley State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.967897, 42.637895],
+    description: "Hiking, -75.967897, 42.637895"
+  },
+  {
+    name: "Cheningo Camping Area",
+    category: "Campsite",
+    additionalCatagories: [],
+    coordinates: [-75.967897, 42.637895],
+    description: "Campsite, -75.967897, 42.637895"
+  },
+  {
+    name: "Charles E Baker State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.4074, 42.7936],
+    description: "Hiking, -75.4074, 42.7936"
+  },
+  {
+    name: "Fillmore Glen State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-76.396, 42.694],
+    description: "NY State Park, -76.396, 42.694"
+  },
+  {
+    name: "Fillmore Glen State Park Campground",
+    category: "Campsite",
+    additionalCatagories: [],
+    coordinates: [-76.42029, 42.7001],
+    description: "Campsite, -76.42029, 42.7001"
+  },
+  {
+    name: "Owasko Flats Nature Preserve",
+    category: "Cayuga_County_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-76.4646, 42.7547],
+    description: "Cayuga County Park, -76.4646, 42.7547"
+  },
+  {
+    name: "Cayuga Lake State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: ["Hiking_Spot", "Lake", "Swimming_Spot"],
+    coordinates: [-76.75, 42.896],
+    description: "NY State Park, -76.75, 42.896"
+  },
+  {
+    name: "Cayuga Lake SP Campground",
+    category: "Campsite",
+    additionalCatagories: [],
+    coordinates: [-76.75556, 42.89833],
+    description: "Campsite, -76.75556, 42.89833"
+  },
+  {
+    name: "Great Gulley",
+    category: "Hiking_Spot",
+    additionalCatagories: ["Waterfall"],
+    coordinates: [-76.70188, 42.80812],
+    description: "Hiking, -76.70188, 42.80812"
+  },
+  {
+    name: "Sterling Nature Centre",
+    category: "Cayuga_County_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-76.6573475, 43.3786619],
+    description: "Cayuga County Park, -76.6573475, 43.3786619"
+  },
+  {
+    name: "Gorton Lake State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.353905, 42.866839],
+    description: "Hiking, -75.353905, 42.866839"
+  },
+  {
+    name: "Lake Moraine",
+    category: "Lake",
+    additionalCatagories: ["Swimming_Spot"],
+    coordinates: [-75.5177, 42.8551],
+    description: "Lake, -75.5177, 42.8551"
+  },
+  {
+    name: "Brookfield Railroad State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.364686, 42.830681],
+    description: "Hiking, -75.364686, 42.830681"
+  },
+  {
+    name: "Lebanon State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.65, 42.7499],
+    description: "Hiking, -75.65, 42.7499"
+  },
+  {
+    name: "Lebanon Reservoir",
+    category: "Lake",
+    additionalCatagories: ["Swimming_Spot"],
+    coordinates: [-75.602, 42.801],
+    description: "Lake, -75.602, 42.801"
+  },
+  {
+    name: "Lebanon Reservoir Campground",
+    category: "Campsite",
+    additionalCatagories: [],
+    coordinates: [-75.5931, 42.8047],
+    description: "Campsite, -75.5931, 42.8047"
+  },
+  {
+    name: "Earlville State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.5947, 42.7592],
+    description: "Hiking, -75.5947, 42.7592"
+  },
+  {
+    name: "Texas Hill State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.690086, 42.749858],
+    description: "Hiking, -75.690086, 42.749858"
+  },
+  {
+    name: "Muller Hill State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.7800, 42.7692],
+    description: "Hiking, -75.7800, 42.7692"
+  },
+  {
+    name: "Mariposa State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.838623, 42.729866],
+    description: "Hiking, -75.838623, 42.729866"
+  },
+  {
+    name: "Three Springs State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.82178, 42.78296],
+    description: "Hiking, -75.82178, 42.78296"
+  },
+  {
+    name: "Morrow Mountain State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [],
+    coordinates: [-75.7640, 42.8055],
+    description: "Hiking, -75.7640, 42.8055"
+  },
+  {
+    name: "Oxbow Falls County Park",
+    category: "Madison_County_Park",
+    additionalCatagories: ["Waterfall"],
+    coordinates: [-75.7428, 43.0308],
+    description: "Madicon County Park, -75.7428, 43.0308"
   }
  
  
