@@ -4102,7 +4102,225 @@ export const places = [
     additionalCatagories: ["Waterfall"],
     coordinates: [-75.7428, 43.0308],
     description: "Madicon County Park, -75.7428, 43.0308"
+  },
+  {
+    name: "Labrador Mountain Ski Area",
+    category: "Downhill_Skiing",
+    additionalCatagories: [""],
+    coordinates: [-76.030455, 42.740472],
+    description: "Ski Area, -76.030455, 42.740472"
+  },
+  {
+    name: "Cuyler Hill State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [""],
+    coordinates: [-75.9046, 42.6677],
+    description: "Hiking, -75.9046, 42.6677"
+  },
+  {
+    name: "Morgan Hill State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [""],
+    coordinates: [-75.9984, 42.78],
+    description: "Hiking, -75.9984, 42.78"
+  },
+  {
+    name: "Labrador Hollow Unique Area",
+    category: "Hiking",
+    additionalCatagories: ["Lake"],
+    coordinates: [-76.0461, 42.7861],
+    description: "Hiking, -76.0461, 42.7861"
+  },
+  {
+    name: "Song Mountain Ski Resort",
+    category: "Downhill_Skiing",
+    additionalCatagories: [""],
+    coordinates: [-76.1542, 42.7754],
+    description: "Ski Area, -76.1542, 42.7754"
+  },
+  {
+    name: "Bear Swamp State Forest",
+    category: "Hiking",
+    additionalCatagories: [""],
+    coordinates: [-76.2885, 42.7473],
+    description: "Hiking, -76.2885, 42.7473"
+  },
+  {
+    name: "Spafford Forest",
+    category: "Onondaga_County_Park",
+    additionalCatagories: ["Hiking", "Waterfall"],
+    coordinates: [-76.2210263, 42.7923319],
+    description: "Onondaga County Forest, -76.2210263, 42.7923319"
+  },
+  {
+    name: "Bucktail Waterfall Park",
+    category: "Hiking_Spot",
+    additionalCatagories: ["Waterfall"],
+    coordinates: [-76.24121, 42.82214],
+    description: "Hiking, -76.24121, 42.82214"
+  },
+  {
+    name: "Owasko Bluffs Nature Preserve",
+    category: "Cayuga_County_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-76.4924, 42.8279],
+    description: "Cayuga County Park, -76.4924, 42.8279"
+  },
+  {
+    name: "Dickinson Conservation Area",
+    category: "Onondaga_County_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-76.268026, 42.760777],
+    description: "Onondaga County Park, -76.268026, 42.760777"
+  },
+  {
+    name: "Otisco Lake Park",
+    category: "Onondaga_County_Park",
+    additionalCatagories: ["Lake"],
+    coordinates: [-76.3008, 42.8937],
+    description: "Onondaga County Park, -76.3008, 42.8937"
+  },
+  {
+    name: "Otisco Lake Campgrounds",
+    category: "Campsite",
+    additionalCatagories: [""],
+    coordinates: [-76.2493, 42.8467],
+    description: "Campsite, "
+  },
+  {
+    name: "Bahar Preserve and Carpenter's Falls",
+    category: "Cayuga_County_Park",
+    additionalCatagories: ["Hiking_Spot", "Waterfall"],
+    coordinates: [-76.3415, 42.8133],
+    description: "Cayuga County_Park, -76.3415, 42.8133"
+  },
+  {
+    name: "Emerson Park",
+    category: "Cayuga_County_Park",
+    additionalCatagories: ["Lake", "Other_Park"],
+    coordinates: [-76.536329, 42.9042341],
+    description: "Cayuga County Park, -76.536329, 42.9042341"
+  },
+  {
+    name: "Clark Reservation State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: ["Hiking_Spot", "Lake"],
+    coordinates: [-76.09473, 42.99295],
+    description: "NY State Park, -76.09473, 42.99295"
+  },
+  {
+    name: "Charlie C Major Nature Trail",
+    category: "Hiking_Spot",
+    additionalCatagories: [""],
+    coordinates: [-76.4440114, 42.9730976],
+    description: "Short Hike, -76.4440114, 42.9730976"
+  },
+  {
+    name: "Carpenter's Brook Fish Hatchery",
+    category: "Non_Outdoor_Cool_Thing",
+    additionalCatagories: [""],
+    coordinates: [-76.389560, 43.015738],
+    description: "Fish Hatchery, -76.389560, 43.015738"
+  },
+  {
+    name: "Edgecliff Park",
+    category: "Hiking_Spot",
+    additionalCatagories: [""],
+    coordinates: [-76.2716, 43.0265],
+    description: "Hiking, -76.2716, 43.0265"
+  },
+  {
+    name: "Green Lakes SP Campground",
+    category: "Campsite",
+    additionalCatagories: [""],
+    coordinates: [-75.97139, 43.04833],
+    description: "Campsite, -75.97139, 43.04833"
+  },
+  {
+    name: "Chittenango Falls State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: ["Hiking_Spot", "Waterfall"],
+    coordinates: [-75.8434, 42.9787],
+    description: "NY State Park, -75.8434, 42.9787"
+  },
+  {
+    name: "Nichols Pond County Park",
+    category: "Madison_County_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-75.7421, 43.0029],
+    description: "Madison County Park, -75.7421, 43.0029"
+  },
+  {
+    name: "Nelson Swamp Unique Area",
+    category: "Madison_County_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-75.826251, 42.89129],
+    description: "Madison County Park, -75.826251, 42.89129"
+  },
+  ,
+  {
+    name: "Stone Quarry Hill Art Park",
+    category: "Other_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-75.8344595, 42.9118145],
+    description: "Sculpture Park, -75.8344595, 42.9118145"
+  },
+  {
+    name: "Stoney Pond State Forest",
+    category: "Hiking_Spot",
+    additionalCatagories: [""],
+    coordinates: [-75.71594, 42.88044],
+    description: "Hiking_Spot, -75.71594, 42.88044"
+  },
+  {
+    name: "Stoney Pond SF Campground",
+    category: "Campsite",
+    additionalCatagories: [""],
+    coordinates: [-75.71176, 42.88134],
+    description: "Campsite, -75.71176, 42.88134"
+  },
+  {
+    name: "Fair Haven Beach State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: ["Beach", "Lake"],
+    coordinates: [-76.6883, 43.3464],
+    description: "NY State Park, -76.6883, 43.3464"
+  },
+  {
+    name: "Fair Haven Beach SP Campground",
+    category: "Campsite",
+    additionalCatagories: [""],
+    coordinates: [-76.69688, 43.33006],
+    description: "Campsite, -76.69688, 43.33006"
+  },
+  {
+    name: "Battle Island State Park",
+    category: "New_York_State_Park",
+    additionalCatagories: ["Hiking_Spot"],
+    coordinates: [-76.4366, 43.3623],
+    description: "NY State Park, -76.4366, 43.3623"
+  },
+  {
+    name: "Curtiss Gale Wildlife Management Area",
+    category: "Hiking_Spot",
+    additionalCatagories: [""],
+    coordinates: [-76.382948, 43.288673],
+    description: "Hiking, -76.382948, 43.288673"
+  },
+  {
+    name: "Beaver Lake Nature Centre",
+    category: "Hiking_Spot",
+    additionalCatagories: ["Snowshoeing", "Cross_Country_Skiing", "Lake"],
+    coordinates: [-76.4078, 43.1811],
+    description: "Hiking and Skiing, "
+  },
+  {
+    name: "Brantling Ski Area",
+    category: "Downhill_Skiing",
+    additionalCatagories: [""],
+    coordinates: [-77.0672, 43.1488],
+    description: "Ski Area, -77.0672, 43.1488"
   }
- 
+  
  
 ];
