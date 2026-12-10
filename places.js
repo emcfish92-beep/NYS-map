@@ -4140,7 +4140,7 @@ export const places = [
   },
   {
     name: "Bear Swamp State Forest",
-    category: "Hiking",
+    category: "Hiking_Spot",
     additionalCatagories: [""],
     coordinates: [-76.2885, 42.7473],
     description: "Hiking, -76.2885, 42.7473"
